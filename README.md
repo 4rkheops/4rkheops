@@ -11,5 +11,6 @@ ask for me discord!!!!!!</p>
 </p>
 
 [SIGN TREE RIGHT NOW (this link is to my tree if you couldnt tell) !!!!!!!!!!!!!!!!!!!!!!!!!](https://colormytree.me/2026/01M99VQTGZ2EVT0CPR99FK90XK)
+![](https://64.media.tumblr.com/b0aa78eddb774db3fc0499d43e4c9032/0a48e280ae329649-c7/s640x960/a52c2b574b6138a27a2e54a9f4d5f76a4f8bc533.pnj)
 
-![](https://64.media.tumblr.com/a288067c57c15abecf9eeae0d71e00e2/8698c2e0c0fb4b37-f0/s2048x3072/417cbaaa1e0d81f974982acefcd5b2f48efb5b34.pnj)
+<img src="https://64.media.tumblr.com/0228fd222c3c3143eea26ac174532d75/b3aa535b6b313f39-a2/s2048x3072/7d9b90aaf846da1c3660fbbad6a9662c1b44c3dd.pnj" width="900">
